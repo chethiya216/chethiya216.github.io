@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+  --color-paper: #f3f6f8;
+  --color-ink: #14213d;
+  --color-blue: #2f4be0;
+  --color-sun: #ffb703;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --color-paper: #101a30; --color-ink: #e8eefc; }
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { @apply bg-paper font-sans text-ink antialiased; }
+a:focus-visible { @apply outline-4 outline-offset-4 outline-sun; }
