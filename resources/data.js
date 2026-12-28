@@ -82,7 +82,22 @@ const portfolioData = {
             "score": "English A, ICT A"
         }
     ],
-    "experience": [],
+    "experience": [
+        {
+            role: "AI Annotator & Language Expert",
+            type: "Freelance",
+            company: "OneForma (Centific Global Solutions Inc)",
+            location: "Remote",
+            startDate: "Jan 2026",
+            endDate: "Present",
+            startDateTime: "2026-01",
+            endDateTime: "",
+            description: "Performed image annotation, CYU action-item evaluation, text-to-image safety and quality rating, and model performance assessments.",
+            stats: ["2000+ Safety Translations", "100+ Image Bias evaluations", "4+ Projects"], // Optional: add your verified stats array here when ready
+            skills: ["Image Annotation", "CYU Action Items", "Text-to-Image Rating", "Performance Rating", "Image Safety"]
+        }
+
+    ],
     "certifications": [],
     "projects": [
         {
