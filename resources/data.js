@@ -9,7 +9,7 @@ const portfolioData = {
         "Graphic Designer"
     ],
     "microline": "Java | PHP | Python | MySQL | JavaScript | HTML & CSS",
-    "heroImage": "https://github.com/chethiya216.png",
+    "heroImage": "resources/assets/hero/chethiya216.png",
     "email": "chethiyalakshan216@gmail.com",
     "phone": "+94 77 987 2446",
     "bio": "I'm a software developer in training who builds desktop applications, websites and graphic designs. I'm looking for an internship or junior developer role.",
